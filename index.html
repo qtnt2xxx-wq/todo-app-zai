@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App - Ứng dụng Quản lý Công việc</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="app-header">
+            <h1>
+                <i class="fas fa-tasks"></i>
+                Todo List App
+            </h1>
+            <p class="subtitle">Quản lý công việc hiệu quả và đơn giản</p>
+        </header>
+
+        <main class="app-main">
+            <!-- Add Todo Section -->
+            <section class="add-todo-section">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="todoInput" 
+                        placeholder="Thêm công việc mới..." 
+                        maxlength="100"
+                        autocomplete="off"
+                    >
+                    <button id="addBtn" class="add-btn">
+                        <i class="fas fa-plus"></i>
+                        Thêm
+                    </button>
+                </div>
+            </section>
+
+            <!-- Filter Section -->
+            <section class="filter-section">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">
+                        <i class="fas fa-list"></i>
+                        Tất cả
+                    </button>
+                    <button class="filter-btn" data-filter="active">
+                        <i class="fas fa-clock"></i>
+                        Chưa làm
+                    </button>
+                    <button class="filter-btn" data-filter="completed">
+                        <i class="fas fa-check-circle"></i>
+                        Hoàn thành
+                    </button>
+                </div>
+                <button id="clearCompleted" class="clear-btn">
+                    <i class="fas fa-broom"></i>
+                    Xóa hoàn thành
+                </button>
+            </section>
+
+            <!-- Todo List Section -->
+            <section class="todo-list-section">
+                <div id="todoList" class="todo-list">
+                    <!-- Todos will be rendered here -->
+                </div>
+            </section>
+
+            <!-- Stats Section -->
+            <section class="stats-section">
+                <div class="stats">
+                    <span id="totalTasks">Tổng: 0 | Hoàn thành: 0</span>
+                </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p>
+                <i class="fas fa-code"></i>
+                Built with ❤️ using vanilla JavaScript
+            </p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
